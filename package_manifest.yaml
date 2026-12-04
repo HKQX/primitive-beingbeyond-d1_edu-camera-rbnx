@@ -1,0 +1,14 @@
+manifestVersion: 1
+package:
+  name: robonix.primitive.beingbeyond.d1_edu.camera
+  version: 0.1.0
+  description: D1 EDU USB stereo camera single-eye colour snapshot for Jetson.
+  maintainers: ["Xhn <xiahaonan@tlaic.ac.cn>"]
+  license: MulanPSL-2.0
+  tags: [primitive, camera, beingbeyond, d1-edu, jetson]
+build: bash scripts/build.sh
+start: bash scripts/start.sh
+capabilities:
+  - name: robonix/primitive/camera/snapshot
+    transport: grpc
+depends: []
